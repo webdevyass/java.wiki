@@ -1,5 +1,6 @@
-public static void main(String[] args) throws Exception {
+test
 
+public static void main(String[] args) throws Exception {
         int [] lista = {5,7,8,3,12,45,88};
          visualizar(lista);
         if(lista.length % 2 == 0){
